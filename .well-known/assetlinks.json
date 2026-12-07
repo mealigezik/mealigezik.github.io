@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bilgepanter.deutschnivo",
+      "sha256_cert_fingerprints": [
+        "BF:26:24:ED:03:6B:DB:C0:0C:14:01:13:D5:F0:85:0A:39:36:A8:A7:28:5E:BB:E5:0C:BF:9D:14:56:5A:91:BB"
+      ]
+    }
+  }
+]
